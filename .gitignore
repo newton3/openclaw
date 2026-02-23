@@ -82,6 +82,7 @@ USER.md
 
 # local tooling
 .serena/
+.claude/
 
 # Agent credentials and memory (NEVER COMMIT)
 /memory/
